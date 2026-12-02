@@ -1,7 +1,8 @@
+import { ENV } from '@/configs/env';
 import axios from 'axios';
 
 const axiosClient = axios.create({
-  baseURL: 'https://orderqr-api.unicode.vn/api/v1',
+  baseURL: ENV.SERVER_API,
   timeout: 10000,
   headers: {
     'Content-Type': 'application/json',
